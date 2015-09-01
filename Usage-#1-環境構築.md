@@ -1,3 +1,5 @@
+gulp-sass-php usage #1
+
 # 使用にあたって
 
 
@@ -26,7 +28,7 @@ INSTALLをクリックしてインストーラーをDLし起動、インスト�
 
 #### Mac
 
-homebrewからインストールするのがよいかと思います。
+[homebrew](http://brew.sh/index_ja.html)からインストールするのがよいかと思います。
 
 
 インストールが完了したらターミナル（コマンドプロンプト）を起動し、以下のコマンドを実行します。
@@ -59,7 +61,13 @@ gulp -v
 
 ### XAMPP（MAMP）のインストール
 
-[XAMPP](https://www.google.co.jp/search?client=safari&rls=en&q=XAMPP%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB&ie=UTF-8&oe=UTF-8&gfe_rd=cr&ei=TLLeVYHfI7D98wfJ1o2ICQ)、[MAMP](https://www.google.co.jp/search?client=safari&rls=en&q=XAMPP%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB&ie=UTF-8&oe=UTF-8&gfe_rd=cr&ei=TLLeVYHfI7D98wfJ1o2ICQ#q=mamp+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を参考にインストールしてください。
+#### Windows
+
+[XAMPP](https://www.google.co.jp/search?client=safari&rls=en&q=XAMPP%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB&ie=UTF-8&oe=UTF-8&gfe_rd=cr&ei=TLLeVYHfI7D98wfJ1o2ICQ)を参考にインストールしてください。
+
+#### Mac
+
+[MAMP](https://www.google.co.jp/search?client=safari&rls=en&q=XAMPP%E3%80%80%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB&ie=UTF-8&oe=UTF-8&gfe_rd=cr&ei=TLLeVYHfI7D98wfJ1o2ICQ#q=mamp+%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)を参考にインストールしてください。
 
 ### Port設定
 
