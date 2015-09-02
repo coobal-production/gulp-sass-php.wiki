@@ -168,7 +168,7 @@ http://localhost:3000 が自動的に開き、ページが表示されればOK�
 gulp cssmin
 ```
 
-pplication.cssがminifyされ、application.min.cssが生成されます。
+application.cssがminifyされ、application.min.cssが生成されます。
 
-
+※application.jsは更新するたびに自動でminifyされます。
 
