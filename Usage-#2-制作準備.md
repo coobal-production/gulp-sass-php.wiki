@@ -128,5 +128,47 @@ XAMPP（MAMP）を起動します。
 gulp
 ```
 
-自動的にブラウザが立ち上がり、ページが表示されればOKです。
+``` terminal
+[h:m:s] Using gulpfile /ディレクトリパス/mu_app/gulpfile.js
+[h:m:s] Starting 'browser-sync'...
+[h:m:s] Finished 'browser-sync' after 11 ms
+[h:m:s] Starting 'watch'...
+[h:m:s] Finished 'watch' after 32 ms
+[h:m:s] Starting 'default'...
+[h:m:s] Finished 'default' after 3.3 μs
+[BS] Proxying: http://localhost:8080
+[BS] Access URLs:
+ -------------------------------------
+       Local: http://localhost:3000
+    External: http://IPアドレス:3000
+ -------------------------------------
+          UI: http://localhost:3001
+ UI External: http://IPアドレス:3001
+ -------------------------------------
+```
+
+http://localhost:3000 が自動的に開き、ページが表示されればOKです。
+
+また、同じローカルネットワーク上で http://IPアドレス:3000 にアクセスすることで、スクロールやフォーム入力、クリック等の挙動がsyncされます。
+※Port:3001で管理画面にアクセスでき、syncの設定を変更できます。
+
+### gulp task
+
+- src/_sass/**/*.scss
+- public_html/assets/javascripts/application.js
+- public_html/**/*.php
+
+上記ファイルの監視対象としており、各ファイルが更新されたら自動でコンパイル及びブラウザリロードされます。
+
+### css minify
+
+ターミナル（コマンドプロンプト）でmy_appに移動し、下記コマンドを実行します。
+
+``` terminal
+gulp cssmin
+```
+
+pplication.cssがminifyされ、application.min.cssが生成されます。
+
+
 
