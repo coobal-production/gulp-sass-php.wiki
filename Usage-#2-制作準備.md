@@ -155,9 +155,9 @@ http://localhost:3000 が自動的に開き、ページが表示されればOK�
 
 ### gulp task
 
-- src/_sass/**/*.scss
+- src/_sass/\*\*/\*.scss
 - public_html/assets/javascripts/application.js
-- public_html/**/*.php
+- public_html/\*\*/\*.php
 
 上記ファイルの監視対象としており、各ファイルが更新されたら自動でコンパイル及びブラウザリロードされます。
 
@@ -172,4 +172,3 @@ gulp cssmin
 application.cssがminifyされ、application.min.cssが生成されます。
 
 ※application.jsは更新するたびに自動でminifyされます。
-
