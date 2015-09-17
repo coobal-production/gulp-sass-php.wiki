@@ -96,6 +96,11 @@ Listen 8090
 ### Windows
 
 ``` httpd-vhosts
+<VirtualHost *:80>
+    DocumentRoot "C://xampp/htdocs"
+    ServerName localhost
+</VirtualHost>
+
 <VirtualHost *:8080>
     DocumentRoot "C://xampp/htdocs/my_app/public_html"
     ServerName localhost
@@ -105,6 +110,11 @@ Listen 8090
 ### Mac
 
 ``` httpd-vhosts
+<VirtualHost *:80>
+    DocumentRoot "/Applications/MAMP/htdocs"
+    ServerName localhost
+</VirtualHost>
+
 <VirtualHost *:8080>
     DocumentRoot "/Applications/MAMP/htdocs/my_app/public_html"
     ServerName localhost
