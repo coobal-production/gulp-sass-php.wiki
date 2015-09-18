@@ -20,10 +20,8 @@ imgタグに.overを追加することで、hover状態になった時に ファ
 
 一般的なアンカーリンクにdata-scroll属性を追加（\<a href="#hoge" data-scroll>hoge\</a>）することでスムーズスクロール付きアンカーリンクとなります。
 
-1. ページトップへスクロールさせる場合は href="#page_top" としてください。
-  その際、bodyなどに#page_topを入れる必要はありません。
-
-2. data-scroll="(int)"でスクロール位置を調整できます。
+ページトップへスクロールさせる場合は href="#page_top" としてください。
+その際、bodyなどに#page_topを入れる必要はありません。
 
 ``` html
 <!-- #mainにスムーズスクロール -->
@@ -33,16 +31,73 @@ imgタグに.overを追加することで、hover状態になった時に ファ
 <div id="main">メインコンテンツ</div>
 
 
+<!-- ページトップにスムーズスクロール -->
+<a href="#page_top" data-scroll>ページトップへ</a>
+
+
+<!-- 通常アンカー、スムーズスクロールなし -->
+<a href="#anchor">アンカーリンク</a>
+```
+
+### オプション
+
+data-scrollに数値を入れることで、スクロール位置の調整ができます。
+
+
+``` html
 <!-- #subから15px手前にスムーズスクロール -->
 <a href="#sub" data-scroll="15">サブコンテンツ</a>
 
 <!-- ここから15px手前にスクロール -->
 <div id="sub">サブコンテンツ</div>
-
-
-<!-- スムーズスクロールしない -->
-<a href="#tab1">タブ 01</a>
 ```
+
+
+## タブ切り替え（アコーディオン）
+
+``` html
+<div data-tab>
+  <ul>
+    <li><a href="#tab01" data-tab-label="true">タブ01</a></li>
+    <li><a href="#tab02" data-tab-label>タブ02</a></li>
+    <li><a href="#tab03" data-tab-label>タブ03</a></li>
+  </ul>
+  <div id="tab01" data-tab-content="true">コンテンツ01</div>
+  <div id="tab02" data-tab-content>コンテンツ02</div>
+  <div id="tab03" data-tab-content>コンテンツ03</div>
+</div>
+```
+
+- デフォルトでアクティブにしておきたいタブ、表示させておきたいコンテンツの属性値を true にしてください
+- htmlタグ、構造については data-tab 内であればどのような形でも動作します
+
+html構造を変えればアコーディオンにすることもできます。
+
+``` html
+<div data-tab>
+  <div><a href="#acc01" data-tab-label>アコーディオン01</a></div>
+  <div id="acc01" data-tab-content>コンテンツ01</div>
+  <div><a href="#acc02" data-tab-label>アコーディオン02</a></div>
+  <div id="acc02" data-tab-content>コンテンツ02</div>
+  <div><a href="#acc03" data-tab-label>アコーディオン03</a></div>
+  <div id="acc03" data-tab-content>コンテンツ03</div>
+</div>
+```
+
+### オプション
+
+\<div data-tab> に属性を加えることでアニメーションやスピードを調整できます。
+
+``` thml
+<!-- アニメーション：フェード　スピード：1sec -->
+<div data-tab data-tab-effect="fade" data-tab-speed="1000">
+
+<!-- アニメーション：スライド　スピード：.3sec -->
+<div data-tab data-tab-effect="slide" data-tab-speed="300">
+```
+
+- アニメーションは fade、slide の2種類です。
+- デフォルトはアニメーションなし、スピード.5secです。
 
 
 ## モーダルウィンドウ
